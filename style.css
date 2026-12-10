@@ -1,0 +1,98 @@
+*{
+    box-sizing: border-box; /* Mantém o tamanho exato dos elementos, não aumentando sem querer*/
+    margin: 0; /* remove expaçamento externos padrao dos navegadores*/
+    padding: 0; /* zera espaço por dentro das caixas que o navegador cria sozinho*/
+}
+
+body{
+    height: 100; /* faz o corpo da pagina ocupar 100% da altura*/
+    font-family: Verdana, Geneva, Tahoma, sans-serif; /* define uma fonte pro site*/
+    background-image: url("persona-3-reload-makoto-yuki-train-ride-4k-wallpaper-uhdpaper.com-872@1@n.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+body main{
+    margin-top: 100px;
+}
+main {
+    color: #ffffff;
+    border: 3px solid #ffffff; 
+    border-radius: 50px;
+    width: 350PX;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column; 
+}
+.player{
+    height: 60px;/*altura maxima que a barra podem acançar*/
+    margin-bottom: 25px; /* espaço entre as ondas e botões*/
+    display: flex; /*desgruda os elementos do fundo*/
+    justify-content: center; /*centraliza o conjunto de barras*/
+    align-items: flex-end; /*faz todas creserem de baixo pra cima*/
+    gap: 8px; /*criq um espaço de 8 pixel entre cada barra*/
+}
+.barra1{
+    height: 20px; /*barra baixa*/
+}
+.barra1{
+    height: 60px; /*barra alta*/
+}
+.barra1{
+    height: 30px; /*barra média*/
+}
+.control{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; /*espaço entre outros elementos*/
+}
+.audio {
+    width: 100%;/*faz o player ocupar toda a largura do pai*/
+    height: 40px;/*deixa o player um pouco mais fino e elegantes*/
+    border-radius: 20px;/*arredonda os cantos*/
+}
+/* regra que define quadros-chaves de uma animação, indica como um elemento que deve mudar ao longo do tempo*/
+@keyframes pulsar{
+    0%{
+        height: 15px; /*incio do movimento,ficas baixinha*/ 
+    }
+    50%{
+        height: 60px;
+    }
+    100%{
+        height: 15px;/*no dinal do tempo, ela volta na posição inicial*/
+    }
+}
+.barra{
+    width: 10px;
+    background-color: rgb(42, 188, 214);
+    border-radius: 5px;
+    /*agora o proximo comando liga o keyframe ao elemento barra*/
+    animation: pulsar 1s ease-in-out infinite;
+}
+.barra1 { 
+    animation-delay: -0.7s; 
+}
+.barra2 { 
+    animation-delay: -0.6s; 
+}
+.barra3 {
+     animation-delay: -0.5s;
+     }
+.barra4 {
+     animation-delay: -0.4s; 
+    }
+.barra5 {
+     animation-delay: -0.3s;
+     }
+.barra6 {
+     animation-delay: -0.2s;
+     }
+.barra7 {
+     animation-delay: -0.1s;
+     }
