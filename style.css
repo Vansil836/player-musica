@@ -4,15 +4,18 @@
     padding: 0; /* zera espaço por dentro das caixas que o navegador cria sozinho*/
 }
 
-body{
-    height: 100; /* faz o corpo da pagina ocupar 100% da altura*/
-    font-family: Verdana, Geneva, Tahoma, sans-serif; /* define uma fonte pro site*/
-    background-image: url("persona-3-reload-makoto-yuki-train-ride-4k-wallpaper-uhdpaper.com-872@1@n.jpg");
-    background-repeat: no-repeat;
-    background-size: cover;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
+body {
+  min-height: 100vh;
+  background-image: url("persona-3-reload-makoto-yuki-train-ride-4k-wallpaper-uhdpaper.com-872@1@n.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+display: flex;
+align-items: center;
+flex-direction: column;
+
+}
+
 }
 body main{
     margin-top: 100px;
@@ -70,7 +73,7 @@ main {
 }
 .barra{
     width: 10px;
-    background-color: rgb(42, 188, 214);
+    background-color: #0019FF;
     border-radius: 5px;
     /*agora o proximo comando liga o keyframe ao elemento barra*/
     animation: pulsar 1s ease-in-out infinite;
